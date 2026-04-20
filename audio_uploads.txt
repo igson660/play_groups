@@ -1,0 +1,28 @@
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a1.ogg (size: 113818 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a1_93129189.ogg
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a2.ogg (size: 71783 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a2_fe3b5b6c.ogg
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a3.ogg (size: 87937 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a3_c65fbc4f.ogg
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a4.ogg (size: 141112 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a4_54664dfa.ogg
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a5.ogg (size: 127249 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a5_b78e99e4.ogg
+Uploading file (webdev private): /home/ubuntu/webdev-static-assets/audio-grupos/a6.ogg (size: 52945 bytes)
+File uploaded successfully!
+Storage Path: /manus-storage/a6_9a32c02a.ogg
+
+========== Upload Summary ==========
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a1.ogg -> /manus-storage/a1_93129189.ogg
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a2.ogg -> /manus-storage/a2_fe3b5b6c.ogg
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a3.ogg -> /manus-storage/a3_c65fbc4f.ogg
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a4.ogg -> /manus-storage/a4_54664dfa.ogg
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a5.ogg -> /manus-storage/a5_b78e99e4.ogg
+[SUCCESS] /home/ubuntu/webdev-static-assets/audio-grupos/a6.ogg -> /manus-storage/a6_9a32c02a.ogg
+=====================================
+Total: 6, Success: 6, Failed: 0

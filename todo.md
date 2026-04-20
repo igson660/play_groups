@@ -1,0 +1,5 @@
+- [x] Investigar por que a Vercel retornou 404 NOT_FOUND no deploy atual
+- [x] Ajustar a configuração de output/build para coincidir com o que a Vercel publica
+- [x] Garantir fallback correto das rotas da SPA para /index.html
+- [x] Validar novamente o build estático e a estrutura final publicada
+- [ ] Entregar a correção com instruções objetivas de republicação
